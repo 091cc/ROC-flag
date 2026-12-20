@@ -58,7 +58,7 @@ python3 "ROC_flag(1912-1928)(240x150).py"           # 五色旗
   - 光芒頂點（外圓）半徑為白日體半徑之 $2$ 倍；白日體外圍另有半徑為白日體 $17/15$ 倍的青色圓環。
   - 每道光芒間隔 $30^\circ$，頂點位於外圓周上，基部與白日體相連。
   - 白日體與十二道光芒均為純白色。
-- **配色**：青天 `#14337A rgb(20,51,122)`・白日 `#FFFFFF rgb(255,255,255)`・紅地 `#D90013 rgb(217,0,19)`
+- **配色**：青天 ![14337A](https://placehold.co/16x16/14337A/14337A.png) `#14337A rgb(20,51,122)`・白日 ![FFFFFF](https://placehold.co/16x16/FFFFFF/FFFFFF.png) `#FFFFFF rgb(255,255,255)`・紅地 ![D90013](https://placehold.co/16x16/D90013/D90013.png) `#D90013 rgb(217,0,19)`
 
 <details>
 <summary>十二道光芒的幾何細節（以 240 × 160 為例）</summary>
@@ -71,7 +71,7 @@ python3 "ROC_flag(1912-1928)(240x150).py"           # 五色旗
 
 相鄰兩道光芒的夾角為 $30^\circ$，對應的等腰三角形頂角 $30^\circ$、底角各 $75^\circ$，三邊比為：
 
-$$\text{底} : \text{腰} : \text{腰} = (\sqrt{3}-1) : \sqrt{2} : \sqrt{2}$$
+$$\text{底} : \text{腰} : \text{腰} = (\sqrt{6}-\sqrt{2}) : 2 : 2 \;(= 2\sin 15^\circ : 1 : 1)$$
 
 代入 240 × 160 的實際尺寸：
 
@@ -100,7 +100,7 @@ $$\text{底} : \text{腰} : \text{腰} = (\sqrt{3}-1) : \sqrt{2} : \sqrt{2}$$
 - **外九星**：位於大圓（半徑 $R = \frac{11}{2}$ 單位）上，對應各尖頂。
 - **內九星**：位於小圓（半徑 $r = \frac{3}{2}$ 單位）上，與外星同處一內角平分線方向。
 - **十八顆黃色圓星大小一致**（直徑 1 單位）。
-- **配色**：正紅 `#FF0000`・正黑 `#000000`・正黃 `#FFFF00`
+- **配色**：正紅 ![FF0000](https://placehold.co/16x16/FF0000/FF0000.png) `#FF0000`・正黑 ![000000](https://placehold.co/16x16/000000/000000.png) `#000000`・正黃 ![FFFF00](https://placehold.co/16x16/FFFF00/FFFF00.png) `#FFFF00`
 
 <details>
 <summary>幾何公式</summary>
@@ -139,11 +139,11 @@ base = 36 * math.sin(math.pi / 9)
 
 | 橫條 | 顏色 | 色碼 | 象徵民族 |
 | --- | --- | --- | --- |
-| 第一條 | 紅 | `#CE1126` | 漢族 |
-| 第二條 | 黃 | `#FCD116` | 滿族 |
-| 第三條 | 藍 | `#002B7F` | 蒙古族 |
-| 第四條 | 白 | `#FFFFFF` | 回族 |
-| 第五條 | 黑 | `#000000` | 藏族 |
+| 第一條 | 紅 | ![CE1126](https://placehold.co/16x16/CE1126/CE1126.png) `#CE1126` | 漢族 |
+| 第二條 | 黃 | ![FCD116](https://placehold.co/16x16/FCD116/FCD116.png) `#FCD116` | 滿族 |
+| 第三條 | 藍 | ![002B7F](https://placehold.co/16x16/002B7F/002B7F.png) `#002B7F` | 蒙古族 |
+| 第四條 | 白 | ![FFFFFF](https://placehold.co/16x16/FFFFFF/FFFFFF.png) `#FFFFFF` | 回族 |
+| 第五條 | 黑 | ![000000](https://placehold.co/16x16/000000/000000.png) `#000000` | 藏族 |
 
 ---
 
@@ -221,7 +221,7 @@ python3 "ROC_flag(1912-1928)(240x150).py"           # Five-Color Flag
   - The outer radius (ray tips) is 2 times the radius of the sun body; a blue ring 17/15 times the sun-body radius surrounds the sun body.
   - Rays are spaced at 30° intervals, with tips on the outer circle and bases joined to the sun body.
   - The sun body and all twelve rays are solid white.
-- **Colors**: Blue `#14337A`・White `#FFFFFF`・Red `#D90013`
+- **Colors**: Blue ![14337A](https://placehold.co/16x16/14337A/14337A.png) `#14337A`・White ![FFFFFF](https://placehold.co/16x16/FFFFFF/FFFFFF.png) `#FFFFFF`・Red ![D90013](https://placehold.co/16x16/D90013/D90013.png) `#D90013`
 
 <details>
 <summary>Geometry of the twelve rays (example: 240 × 160)</summary>
@@ -234,7 +234,7 @@ python3 "ROC_flag(1912-1928)(240x150).py"           # Five-Color Flag
 
 The angle between two adjacent rays is $30^\circ$, giving an isosceles triangle with a $30^\circ$ vertex angle and two $75^\circ$ base angles. Its side ratio is:
 
-$$\text{Base} : \text{Side} : \text{Side} = (\sqrt{3}-1) : \sqrt{2} : \sqrt{2}$$
+$$\text{Base} : \text{Side} : \text{Side} = (\sqrt{6}-\sqrt{2}) : 2 : 2 \;(= 2\sin 15^\circ : 1 : 1)$$
 
 With the actual 240 × 160 dimensions:
 
@@ -263,7 +263,7 @@ Based on research by the Wuchang Uprising Comrades Association, using flag width
 - **Outer 9 stars**: on the large circle ($R = \frac{11}{2}$ units), at each spike tip.
 - **Inner 9 stars**: on the small circle ($r = \frac{3}{2}$ units), along each interior angle bisector.
 - **All 18 yellow circles are equal in size** (diameter 1 unit).
-- **Colors**: Red `#FF0000` ・ Black `#000000` ・ Yellow `#FFFF00`
+- **Colors**: Red ![FF0000](https://placehold.co/16x16/FF0000/FF0000.png) `#FF0000` ・ Black ![000000](https://placehold.co/16x16/000000/000000.png) `#000000` ・ Yellow ![FFFF00](https://placehold.co/16x16/FFFF00/FFFF00.png) `#FFFF00`
 
 <details>
 <summary>Geometry</summary>
@@ -302,11 +302,11 @@ The Five-Color Flag was the first national flag of the Republic of China, used b
 
 | Stripe | Color | Hex | People represented |
 | --- | --- | --- | --- |
-| 1st | Red | `#CE1126` | Han |
-| 2nd | Yellow | `#FCD116` | Manchu |
-| 3rd | Blue | `#002B7F` | Mongol |
-| 4th | White | `#FFFFFF` | Hui |
-| 5th | Black | `#000000` | Tibetan |
+| 1st | Red | ![CE1126](https://placehold.co/16x16/CE1126/CE1126.png) `#CE1126` | Han |
+| 2nd | Yellow | ![FCD116](https://placehold.co/16x16/FCD116/FCD116.png) `#FCD116` | Manchu |
+| 3rd | Blue | ![002B7F](https://placehold.co/16x16/002B7F/002B7F.png) `#002B7F` | Mongol |
+| 4th | White | ![FFFFFF](https://placehold.co/16x16/FFFFFF/FFFFFF.png) `#FFFFFF` | Hui |
+| 5th | Black | ![000000](https://placehold.co/16x16/000000/000000.png) `#000000` | Tibetan |
 
 ---
 

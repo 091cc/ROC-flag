@@ -37,7 +37,7 @@ for i in range(2):
 t.end_fill()
 t.penup()
 
-t.color("#FFFFFF")
+t.color("#000000", "#FFFFFF")  # black outline so the white stripe is visible
 t.goto(-120, -15)
 t.pendown()
 t.begin_fill()
