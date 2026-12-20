@@ -55,10 +55,10 @@ python3 "ROC_flag(1912-1928)(240x150).py"           # 五色旗
 - **白日位置**：以青天長方形之中心為白日圓心。
 - **白日體**：半徑為青天寬度（較長邊）之 $1/8$。
 - **十二道光芒**：
-  - 光芒頂點（外圓）半徑為白日體半徑之 $17/15$ 倍。
+  - 光芒頂點（外圓）半徑為白日體半徑之 $2$ 倍；白日體外圍另有半徑為白日體 $17/15$ 倍的青色圓環。
   - 每道光芒間隔 $30^\circ$，頂點位於外圓周上，基部與白日體相連。
   - 白日體與十二道光芒均為純白色。
-- **配色**：青天 `#14337A rgb(20,51,122)`・白日 `#FFFFFF rgb(204,0,14)`・紅地 `#CC000E rgb(255,255,255)`
+- **配色**：青天 `#14337A rgb(20,51,122)`・白日 `#FFFFFF rgb(255,255,255)`・紅地 `#D90013 rgb(217,0,19)`
 
 <details>
 <summary>十二道光芒的幾何細節（以 240 × 160 為例）</summary>
@@ -82,7 +82,8 @@ $$\text{底} : \text{腰} : \text{腰} = (\sqrt{3}-1) : \sqrt{2} : \sqrt{2}$$
 | 白日體半徑 | $120 \times \frac{1}{8}$ | 15 |
 | 青天外圓半徑（藍環） | $15 \times \frac{17}{15}$ | 17 |
 | 外圓半徑（光芒頂點） | $15 \times 2$ | 30 |
-| 三角形底邊（若腰 = 外圓半徑） | $30 \times \frac{\sqrt{3}-1}{\sqrt{2}}$ | ≈ 15.53 |
+| 三角形腰長（頂點至底邊端點） | $30 \div \cos 15^\circ = 30(\sqrt{6}-\sqrt{2})$ | ≈ 31.06 |
+| 三角形底邊（頂點至圓心距離 = 30） | $2 \times 30 \tan 15^\circ = 60(2-\sqrt{3})$ | ≈ 16.08 |
 
 </details>
 
@@ -95,10 +96,10 @@ $$\text{底} : \text{腰} : \text{腰} = (\sqrt{3}-1) : \sqrt{2} : \sqrt{2}$$
 依據**武昌首義同志會**考證，以旗橫長 $L=20$ 單位為基準：
 
 - **旗面**：橫:縱 = **8:5** 的正紅色長方形。
-- **黑色九角星**：施萊夫利符號 **{9/4}**，每個尖角 $20^\circ$，置中於旗面。
+- **黑色九角星**：外半徑 $R=\frac{11}{2}$、內半徑 $r=\frac{3}{2}$ 的九角星（每個尖角約 $14.3^\circ$），置中於旗面。
 - **外九星**：位於大圓（半徑 $R = \frac{11}{2}$ 單位）上，對應各尖頂。
 - **內九星**：位於小圓（半徑 $r = \frac{3}{2}$ 單位）上，與外星同處一內角平分線方向。
-- **十八顆黃星大小一致**。
+- **十八顆黃色圓星大小一致**（直徑 1 單位）。
 - **配色**：正紅 `#FF0000`・正黑 `#000000`・正黃 `#FFFF00`
 
 <details>
@@ -138,9 +139,9 @@ base = 36 * math.sin(math.pi / 9)
 
 | 橫條 | 顏色 | 色碼 | 象徵民族 |
 | --- | --- | --- | --- |
-| 第一條 | 紅 | `#FE0000` | 漢族 |
-| 第二條 | 黃 | `#FFC000` | 滿族 |
-| 第三條 | 藍 | `#0070C0` | 蒙古族 |
+| 第一條 | 紅 | `#CE1126` | 漢族 |
+| 第二條 | 黃 | `#FCD116` | 滿族 |
+| 第三條 | 藍 | `#002B7F` | 蒙古族 |
 | 第四條 | 白 | `#FFFFFF` | 回族 |
 | 第五條 | 黑 | `#000000` | 藏族 |
 
@@ -168,7 +169,7 @@ base = 36 * math.sin(math.pi / 9)
 
 ### 授權
 
-（請在此填入授權條款，例如 MIT License，並於儲存庫根目錄加入 `LICENSE` 檔。）
+本專案採用 [MIT License](./LICENSE) 授權。
 
 ---
 
@@ -215,12 +216,12 @@ python3 "ROC_flag(1912-1928)(240x150).py"           # Five-Color Flag
 - **Aspect ratio**: a red field with a 3:2 width-to-height ratio.
 - **Blue canton**: a blue rectangle in the upper-left corner occupying 1/4 of the flag area.
 - **Sun placement**: the center of the blue canton is the center of the white sun.
-- **Sun body**: radius equal to 1/8 of the height of the blue canton.
+- **Sun body**: radius equal to 1/8 of the width of the blue canton.
 - **Twelve rays**:
-  - The outer radius (ray tips) is 17/15 times the radius of the sun body.
+  - The outer radius (ray tips) is 2 times the radius of the sun body; a blue ring 17/15 times the sun-body radius surrounds the sun body.
   - Rays are spaced at 30° intervals, with tips on the outer circle and bases joined to the sun body.
   - The sun body and all twelve rays are solid white.
-- **Colors**: Blue `#14337A`・White `#FFFFFF`・Red `#CC000E`
+- **Colors**: Blue `#14337A`・White `#FFFFFF`・Red `#D90013`
 
 <details>
 <summary>Geometry of the twelve rays (example: 240 × 160)</summary>
@@ -239,10 +240,13 @@ With the actual 240 × 160 dimensions:
 
 | Item | Formula | Value |
 | --- | --- | --- |
+| Blue canton width | $240 \times \frac{1}{2}$ | 120 |
 | Blue canton height | $160 \times \frac{1}{2}$ | 80 |
-| Sun body radius | $80 \times \frac{1}{8}$ | 10 |
-| Outer circle radius (ray tips) | $10 \times \frac{17}{15}$ | ≈ 11.33 |
-| Triangle base (if side = outer radius) | $11.33 \times \frac{\sqrt{3}-1}{\sqrt{2}}$ | ≈ 5.87 |
+| Sun body radius | $120 \times \frac{1}{8}$ | 15 |
+| Blue ring radius | $15 \times \frac{17}{15}$ | 17 |
+| Outer circle radius (ray tips) | $15 \times 2$ | 30 |
+| Triangle side (tip to base end) | $30 \div \cos 15^\circ = 30(\sqrt{6}-\sqrt{2})$ | ≈ 31.06 |
+| Triangle base (tip-to-center distance = 30) | $2 \times 30 \tan 15^\circ = 60(2-\sqrt{3})$ | ≈ 16.08 |
 
 </details>
 
@@ -255,10 +259,10 @@ With the actual 240 × 160 dimensions:
 Based on research by the Wuchang Uprising Comrades Association, using flag width $L = 20$ units as the reference:
 
 - **Aspect ratio**: red field, width-to-height = **8:5**.
-- **Black 9-pointed star**: Schläfli symbol **{9/4}**, each point angle $20^\circ$, centered on the flag.
+- **Black 9-pointed star**: outer radius $R=\frac{11}{2}$, inner radius $r=\frac{3}{2}$ (each point angle ≈ $14.3^\circ$), centered on the flag.
 - **Outer 9 stars**: on the large circle ($R = \frac{11}{2}$ units), at each spike tip.
 - **Inner 9 stars**: on the small circle ($r = \frac{3}{2}$ units), along each interior angle bisector.
-- **All 18 yellow circles are equal in size.**
+- **All 18 yellow circles are equal in size** (diameter 1 unit).
 - **Colors**: Red `#FF0000` ・ Black `#000000` ・ Yellow `#FFFF00`
 
 <details>
@@ -298,9 +302,9 @@ The Five-Color Flag was the first national flag of the Republic of China, used b
 
 | Stripe | Color | Hex | People represented |
 | --- | --- | --- | --- |
-| 1st | Red | `#FE0000` | Han |
-| 2nd | Yellow | `#FFC000` | Manchu |
-| 3rd | Blue | `#0070C0` | Mongol |
+| 1st | Red | `#CE1126` | Han |
+| 2nd | Yellow | `#FCD116` | Manchu |
+| 3rd | Blue | `#002B7F` | Mongol |
 | 4th | White | `#FFFFFF` | Hui |
 | 5th | Black | `#000000` | Tibetan |
 
@@ -328,4 +332,4 @@ The **Iron-Blooded 18-Star Flag** specifications are referenced from the [Wuchan
 
 ### License
 
-(Fill in the license here, e.g. MIT License, and add a `LICENSE` file to the repository root.)
+This project is licensed under the [MIT License](./LICENSE).
